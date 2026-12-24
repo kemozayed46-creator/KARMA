@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Placeholder cover">
+  <defs>
+    <pattern id="h" width="28" height="28" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#a855f7" stroke-opacity="0.10" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#0b0b11"/>
+  <rect width="1600" height="900" fill="url(#h)"/>
+  <rect x="40.5" y="40.5" width="1519" height="819" fill="none" stroke="#2a2a3a" stroke-width="2" stroke-dasharray="14 12"/>
+  <text x="800" y="418" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="52" letter-spacing="10" fill="#8b8b9b">PLACEHOLDER COVER</text>
+  <text x="800" y="482" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="4" fill="#4b4b5c">CLIP · 16:9 · replace in items.json</text>
+  <text x="80" y="820" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="6" fill="#3f3f4d">KARMA</text>
+</svg>
