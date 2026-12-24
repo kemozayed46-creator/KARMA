@@ -1,0 +1,87 @@
+{
+  "title": "Karma",
+  "tagline": "Twixtors, clips and Flowframes work.",
+  "sections": [
+    {
+      "id": "twixtors",
+      "title": "Twixtors",
+      "items": [
+        {
+          "name": "Placeholder twixtor 01",
+          "anime": "Dragon Ball",
+          "description": "One line about the shot: the source, the speed ramp, what it was for.",
+          "cover": "assets/covers/placeholder-twixtor.svg",
+          "download": "assets/files/placeholder-twixtor-01.mp4",
+          "link": "",
+          "placeholder": true,
+          "fps": 60,
+          "info": {
+            "Twixtor name": "Name the shot here",
+            "Source": "Anime, episode, timestamp",
+            "Speed": "For example 40%",
+            "Notes": "Anything worth saying about it"
+          }
+        },
+        {
+          "name": "Placeholder twixtor 02",
+          "description": "This card has no cover, no fps and no info on purpose, so you can see every fallback.",
+          "cover": "",
+          "download": "assets/files/placeholder-twixtor-02.mp4",
+          "link": "",
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "clips",
+      "title": "Clips",
+      "items": [
+        {
+          "name": "Placeholder clip 01",
+          "anime": "Dragon Ball",
+          "description": "One line about the edit: the anime, the track, the length.",
+          "cover": "assets/covers/placeholder-clip.svg",
+          "download": "assets/files/placeholder-clip-01.mp4",
+          "link": "https://example.com/replace-with-the-post",
+          "placeholder": true,
+          "fps": 23.976,
+          "info": {
+            "Twixtor name": "Name the edit here",
+            "Source": "Anime, track, length",
+            "Notes": "Anything worth saying about it"
+          }
+        },
+        {
+          "name": "Placeholder clip 02",
+          "anime": "Another anime",
+          "description": "Another placeholder, so a section with more than one card is visible.",
+          "cover": "",
+          "download": "assets/files/placeholder-clip-02.mp4",
+          "link": "",
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "flowframes",
+      "title": "Flowframes",
+      "items": [
+        {
+          "name": "Placeholder Flowframes test 01",
+          "anime": "Another anime",
+          "description": "One line about the interpolation: the model, the factor, the source.",
+          "cover": "assets/covers/placeholder-flowframes.svg",
+          "download": "assets/files/placeholder-flowframes-01.mp4",
+          "link": "",
+          "placeholder": true,
+          "fps": 60,
+          "info": {
+            "Twixtor name": "Name the test here",
+            "Source": "The clip it came from",
+            "Notes": "Model and factor, anything worth saying"
+          }
+        }
+      ]
+    }
+  ]
+}

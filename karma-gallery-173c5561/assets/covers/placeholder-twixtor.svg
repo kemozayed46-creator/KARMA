@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Placeholder cover">
+  <defs>
+    <pattern id="h" width="30" height="30" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#ffffff" stroke-opacity="0.022" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#0b0a10"/>
+  <rect width="1600" height="900" fill="url(#h)"/>
+  <rect x="44.5" y="44.5" width="1511" height="811" fill="none" stroke="#242331" stroke-width="2" stroke-dasharray="16 14"/>
+  <text x="800" y="452" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" letter-spacing="12" fill="#5a5966">PLACEHOLDER</text>
+  <text x="800" y="506" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="6" fill="#3c3b47">TWIXTOR &#183; 16:9</text>
+</svg>
